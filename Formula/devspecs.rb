@@ -5,21 +5,21 @@
 class Devspecs < Formula
   desc "DevSpecs CLI - local-first task slices and repo-grounded context for AI coding agents"
   homepage "https://github.com/devspecs-com/devspecs-cli"
-  version "1.5.0"
+  version "1.5.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/devspecs-com/devspecs-cli/releases/download/v1.5.0/devspecs_1.5.0_darwin_x86_64.tar.gz"
-      sha256 "61b1b6826ed5b828a7ff53ce51f9f3cbb75810ff93d2793f1205ce4e78666987"
+      url "https://github.com/devspecs-com/devspecs-cli/releases/download/v1.5.1/devspecs_1.5.1_darwin_x86_64.tar.gz"
+      sha256 "c933a40b159e839b2056cee19408177e6a23e85492522a5a3ac0b57e38ccda1d"
 
       define_method(:install) do
         bin.install "ds"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/devspecs-com/devspecs-cli/releases/download/v1.5.0/devspecs_1.5.0_darwin_arm64.tar.gz"
-      sha256 "ef6ba3434f34708840d93d8fb63d0aca5aa2fdc42f4541da55463084e6a611f3"
+      url "https://github.com/devspecs-com/devspecs-cli/releases/download/v1.5.1/devspecs_1.5.1_darwin_arm64.tar.gz"
+      sha256 "d7ede350bfe9eccc20ffe5a703a393630f712c9190d252a0aced963d5c0708ae"
 
       define_method(:install) do
         bin.install "ds"
@@ -29,15 +29,15 @@ class Devspecs < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/devspecs-com/devspecs-cli/releases/download/v1.5.0/devspecs_1.5.0_linux_x86_64.tar.gz"
-      sha256 "fa89d98cbdbff3f902aed00e27a2e13d922473105c1a261067406c59957c13fd"
+      url "https://github.com/devspecs-com/devspecs-cli/releases/download/v1.5.1/devspecs_1.5.1_linux_x86_64.tar.gz"
+      sha256 "774b3d7d8ec4614596ebd3ece558c14a5c186a4e700f9ea5d7a633e60c3f436a"
       define_method(:install) do
         bin.install "ds"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/devspecs-com/devspecs-cli/releases/download/v1.5.0/devspecs_1.5.0_linux_arm64.tar.gz"
-      sha256 "1ff8c2a0080b0c01ebb4e15ef3868d607421f5118f0a8b09f287aa5d5ae13176"
+      url "https://github.com/devspecs-com/devspecs-cli/releases/download/v1.5.1/devspecs_1.5.1_linux_arm64.tar.gz"
+      sha256 "3e85b742a5ac8e93b2e7fcc78a7f7cc1327186f35ca325aa411e583305af5f3b"
       define_method(:install) do
         bin.install "ds"
       end
